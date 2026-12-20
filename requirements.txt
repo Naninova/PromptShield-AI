@@ -1,0 +1,6 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+plotly>=5.18.0
+pytest>=8.0.0
+# Optional PII detection enhancement:
+# presidio-analyzer>=2.2.0
